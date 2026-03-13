@@ -2,14 +2,13 @@ import { StrictMode } from 'react'
 import { createRoot } from 'react-dom/client'
 import './index.css'
 
-import App from './App.jsx'
-import Greeting from './Greeting.jsx'
+import Timer from './Timer'
 
 createRoot(document.getElementById('root')).render(
   
   <StrictMode>
-    <App  name='wasif ali' age={19}/>
-    
+    {/* <App  name='wasif ali' age={19}/> */}
+    <Timer/>
 
   </StrictMode>,
 )

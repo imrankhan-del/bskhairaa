@@ -77,12 +77,11 @@ function App(props) {
            height:'20px',
             borderRadius:'30px'}}></div>
     </div>
-
-          <input type="toggle" name="" id="" />
-
+          
+  
   </div>    
   
-
+        
     
   )
 }
